@@ -164,9 +164,12 @@ body.asc-on,body.asc-on *{cursor:none!important}
 /* ABOUT の写真（切り抜き） */
 .ph.me{width:min(24vw,300px)}
 .ph.me img{aspect-ratio:auto;object-fit:contain;clip-path:none;filter:drop-shadow(0 .6vh 0 rgba(0,0,0,.22))}
-.sf-info{position:absolute;z-index:2;right:4vw;top:13vh;width:min(30vw,440px);padding:1.5vh 1.5vw 1.7vh;background:rgba(10,0,3,.62);border:1px solid rgba(255,74,74,.55);
-  box-shadow:0 0 22px rgba(255,40,50,.16) inset,0 0 18px rgba(255,40,50,.16);color:#ffe6e6;font-size:min(1.85vh,14.5px);line-height:1.7;pointer-events:none;
+.sf-info{position:absolute;z-index:2;left:5vw;bottom:17.5vh;width:min(42vw,580px);padding:min(2.2vh,20px) min(3vh,34px) min(2.4vh,22px) min(4vh,44px);
+  background:linear-gradient(135deg,rgba(40,0,6,.82),rgba(14,0,4,.7));backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  clip-path:polygon(2.5% 0,100% 0,97.5% 100%,0 100%);color:#ffe6e6;font-size:min(1.85vh,14.5px);line-height:1.75;pointer-events:none;
   font-family:'Zen Kaku Gothic New','Hiragino Kaku Gothic ProN','Yu Gothic',sans-serif}
+.sf-info{word-break:auto-phrase;text-wrap:pretty}
+.sf-info::before{content:"";position:absolute;left:0;top:0;bottom:0;width:7px;background:#ff2230}
 .sf-info h3{margin:0;font:400 min(1.7vh,12.5px)/1 'Share Tech Mono','Courier New',monospace;letter-spacing:.2em;color:#ff4a4a;text-shadow:0 0 8px rgba(255,40,40,.7)}
 .sf-info dl{margin:0}
 .sf-info dt{margin-top:.9em;font-family:'Share Tech Mono','Courier New',monospace;font-size:.9em;letter-spacing:.14em;color:#ff7070}
@@ -174,7 +177,7 @@ body.asc-on,body.asc-on *{cursor:none!important}
 .sf-info b{color:#fff;font-weight:700}
 .sf.on .sf-info{animation:sfInfoIn 1.1s .7s both}
 @keyframes sfInfoIn{0%{opacity:0}20%{opacity:.9}32%{opacity:.15}48%{opacity:1}62%{opacity:.4}100%{opacity:1}}
-@media (max-aspect-ratio:1/1){.ph.me{width:min(55vw,300px)}.sf-info{left:5vw;right:5vw;width:auto;top:12vh;font-size:min(2vh,14px)}}
+@media (max-aspect-ratio:1/1){.ph.me{width:min(55vw,300px)}.sf-info{left:5vw;right:5vw;width:auto;bottom:17.5vh;font-size:min(1.9vh,13.5px)}}
 </style>
 </head>
 <body>
